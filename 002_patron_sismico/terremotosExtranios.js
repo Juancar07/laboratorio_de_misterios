@@ -4,8 +4,8 @@
 //patron extraño en el tiempo, la ubicación o la profundidad?
 
 const conteoFechas = {}; //Este es un objeto que contara la cantidad de terremotos por fecha
-    
-const informacion_terremotos = [ //Este es un array con informacion de terremotos
+
+const terremotos = [ //Este es un array con informacion de terremotos
     { //Esta es la forma correcta de declarar un objeto
     magnitud: 4.2,
     lugar: "Guatemala",
@@ -97,3 +97,6 @@ const informacion_terremotos = [ //Este es un array con informacion de terremoto
     },
 ];
 
+
+for (const terremoto of terremotos) {
+    const fecha = terremoto.fecha;
