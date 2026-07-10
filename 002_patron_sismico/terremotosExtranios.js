@@ -10,7 +10,7 @@ const terremotos = [ //Este es un array con informacion de terremotos
     magnitud: 4.2,
     lugar: "Guatemala",
     fecha: "2026-06-01",
-    latitud: 14.6349,
+    latitud: 14.6349,    
     longitud: -90.5069,
     profundidad: 30
     },
@@ -98,5 +98,6 @@ const terremotos = [ //Este es un array con informacion de terremotos
 ];
 
 
-for (const terremoto of terremotos) {
-    const fecha = terremoto.fecha;
+for (const terremoto of terremotos) { //Para cada terremoto en el array de terremotos
+    const fecha = terremoto.fecha; //Leer y guardar la fecha del terremoto
+    
