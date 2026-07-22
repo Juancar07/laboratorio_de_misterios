@@ -1,0 +1,19 @@
+
+[
+  {
+    "nombre": "Asteroide A",
+    "distancia": 850000
+  },
+  {
+    "nombre": "Asteroide B",
+    "distancia": 320000
+  },
+  {
+    "nombre": "Asteroide C",
+    "distancia": 1200000
+  },
+  {
+    "nombre": "Asteroide D",
+    "distancia": 150000
+  }
+]
